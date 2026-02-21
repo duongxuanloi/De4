@@ -1,0 +1,1177 @@
+
+<html>
+<head>
+<meta charset="utf-8">
+<title>1-B18.tex</title>
+
+<style>
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f4f6f9;
+    margin: 0;
+    padding: 20px;
+}
+
+.container {
+    background: white;
+    max-width: 900px;
+    margin: auto;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.08);
+}
+
+.question {
+    margin-bottom: 15px;
+    font-size: 17px;
+}
+
+.answer {
+    margin-left: 15px;
+    margin-bottom: 5px;
+}
+
+button {
+    background: #1976d2;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    font-size: 16px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #125aa0;
+}
+
+#ketqua {
+    font-size: 20px;
+    margin-top: 20px;
+    font-weight: bold;
+    color: #d32f2f;
+}
+
+.MathJax_Display {
+    text-align: center !important;
+    margin: 12px 0 !important;
+}
+</style>
+
+<script>
+window.MathJax = {
+  tex: {
+    inlineMath: [['$', '$'], ['\\(', '\\)']],
+    displayMath: [['$$','$$']],
+  },
+  svg: {
+    fontCache: 'global'
+  }
+};
+</script>
+
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js"></script>
+
+<script>
+function chamDiem() {
+
+    let diem = 0;
+
+    let q0 = document.querySelector('input[name="q0"]:checked');
+    if(q0 && q0.value == "1") {
+        diem += 0.25;
+    }
+    
+    let q1 = document.querySelector('input[name="q1"]:checked');
+    if(q1 && q1.value == "1") {
+        diem += 0.25;
+    }
+    
+    let q2 = document.querySelector('input[name="q2"]:checked');
+    if(q2 && q2.value == "0") {
+        diem += 0.25;
+    }
+    
+    let q3 = document.querySelector('input[name="q3"]:checked');
+    if(q3 && q3.value == "1") {
+        diem += 0.25;
+    }
+    
+    let q4 = document.querySelector('input[name="q4"]:checked');
+    if(q4 && q4.value == "0") {
+        diem += 0.25;
+    }
+    
+    let q5 = document.querySelector('input[name="q5"]:checked');
+    if(q5 && q5.value == "3") {
+        diem += 0.25;
+    }
+    
+    let q6 = document.querySelector('input[name="q6"]:checked');
+    if(q6 && q6.value == "2") {
+        diem += 0.25;
+    }
+    
+    let q7 = document.querySelector('input[name="q7"]:checked');
+    if(q7 && q7.value == "2") {
+        diem += 0.25;
+    }
+    
+    let q8 = document.querySelector('input[name="q8"]:checked');
+    if(q8 && q8.value == "2") {
+        diem += 0.25;
+    }
+    
+    let q9 = document.querySelector('input[name="q9"]:checked');
+    if(q9 && q9.value == "0") {
+        diem += 0.25;
+    }
+    
+    let q10 = document.querySelector('input[name="q10"]:checked');
+    if(q10 && q10.value == "1") {
+        diem += 0.25;
+    }
+    
+    let q11 = document.querySelector('input[name="q11"]:checked');
+    if(q11 && q11.value == "0") {
+        diem += 0.25;
+    }
+    
+    let q12 = document.querySelector('input[name="q12"]:checked');
+    if(q12 && q12.value == "3") {
+        diem += 0.25;
+    }
+    
+    let q13 = document.querySelector('input[name="q13"]:checked');
+    if(q13 && q13.value == "3") {
+        diem += 0.25;
+    }
+    
+    let q14 = document.querySelector('input[name="q14"]:checked');
+    if(q14 && q14.value == "3") {
+        diem += 0.25;
+    }
+    
+    let q15 = document.querySelector('input[name="q15"]:checked');
+    if(q15 && q15.value == "1") {
+        diem += 0.25;
+    }
+    
+    let dung16 = 0;
+    
+    let q16_0 = document.querySelector('input[name="q16_0"]:checked');
+    if(q16_0 && q16_0.value == "false") {
+        dung16++;
+    }
+    
+    let q16_1 = document.querySelector('input[name="q16_1"]:checked');
+    if(q16_1 && q16_1.value == "true") {
+        dung16++;
+    }
+    
+    let q16_2 = document.querySelector('input[name="q16_2"]:checked');
+    if(q16_2 && q16_2.value == "true") {
+        dung16++;
+    }
+    
+    let q16_3 = document.querySelector('input[name="q16_3"]:checked');
+    if(q16_3 && q16_3.value == "true") {
+        dung16++;
+    }
+    
+    if(dung16 == 1) diem += 0.1;
+    if(dung16 == 2) diem += 0.25;
+    if(dung16 == 3) diem += 0.5;
+    if(dung16 == 4) diem += 1;
+    
+    let dung17 = 0;
+    
+    let q17_0 = document.querySelector('input[name="q17_0"]:checked');
+    if(q17_0 && q17_0.value == "false") {
+        dung17++;
+    }
+    
+    let q17_1 = document.querySelector('input[name="q17_1"]:checked');
+    if(q17_1 && q17_1.value == "false") {
+        dung17++;
+    }
+    
+    let q17_2 = document.querySelector('input[name="q17_2"]:checked');
+    if(q17_2 && q17_2.value == "false") {
+        dung17++;
+    }
+    
+    let q17_3 = document.querySelector('input[name="q17_3"]:checked');
+    if(q17_3 && q17_3.value == "true") {
+        dung17++;
+    }
+    
+    let q17_4 = document.querySelector('input[name="q17_4"]:checked');
+    if(q17_4 && q17_4.value == "false") {
+        dung17++;
+    }
+    
+    let q17_5 = document.querySelector('input[name="q17_5"]:checked');
+    if(q17_5 && q17_5.value == "false") {
+        dung17++;
+    }
+    
+    let q17_6 = document.querySelector('input[name="q17_6"]:checked');
+    if(q17_6 && q17_6.value == "false") {
+        dung17++;
+    }
+    
+    let q17_7 = document.querySelector('input[name="q17_7"]:checked');
+    if(q17_7 && q17_7.value == "true") {
+        dung17++;
+    }
+    
+    let q17_8 = document.querySelector('input[name="q17_8"]:checked');
+    if(q17_8 && q17_8.value == "false") {
+        dung17++;
+    }
+    
+    let q17_9 = document.querySelector('input[name="q17_9"]:checked');
+    if(q17_9 && q17_9.value == "false") {
+        dung17++;
+    }
+    
+    let q17_10 = document.querySelector('input[name="q17_10"]:checked');
+    if(q17_10 && q17_10.value == "false") {
+        dung17++;
+    }
+    
+    let q17_11 = document.querySelector('input[name="q17_11"]:checked');
+    if(q17_11 && q17_11.value == "false") {
+        dung17++;
+    }
+    
+    let q17_12 = document.querySelector('input[name="q17_12"]:checked');
+    if(q17_12 && q17_12.value == "false") {
+        dung17++;
+    }
+    
+    let q17_13 = document.querySelector('input[name="q17_13"]:checked');
+    if(q17_13 && q17_13.value == "false") {
+        dung17++;
+    }
+    
+    let q17_14 = document.querySelector('input[name="q17_14"]:checked');
+    if(q17_14 && q17_14.value == "false") {
+        dung17++;
+    }
+    
+    let q17_15 = document.querySelector('input[name="q17_15"]:checked');
+    if(q17_15 && q17_15.value == "false") {
+        dung17++;
+    }
+    
+    let q17_16 = document.querySelector('input[name="q17_16"]:checked');
+    if(q17_16 && q17_16.value == "false") {
+        dung17++;
+    }
+    
+    if(dung17 == 1) diem += 0.1;
+    if(dung17 == 2) diem += 0.25;
+    if(dung17 == 3) diem += 0.5;
+    if(dung17 == 4) diem += 1;
+    
+    let dung18 = 0;
+    
+    let q18_0 = document.querySelector('input[name="q18_0"]:checked');
+    if(q18_0 && q18_0.value == "true") {
+        dung18++;
+    }
+    
+    let q18_1 = document.querySelector('input[name="q18_1"]:checked');
+    if(q18_1 && q18_1.value == "true") {
+        dung18++;
+    }
+    
+    let q18_2 = document.querySelector('input[name="q18_2"]:checked');
+    if(q18_2 && q18_2.value == "false") {
+        dung18++;
+    }
+    
+    let q18_3 = document.querySelector('input[name="q18_3"]:checked');
+    if(q18_3 && q18_3.value == "false") {
+        dung18++;
+    }
+    
+    let q18_4 = document.querySelector('input[name="q18_4"]:checked');
+    if(q18_4 && q18_4.value == "false") {
+        dung18++;
+    }
+    
+    let q18_5 = document.querySelector('input[name="q18_5"]:checked');
+    if(q18_5 && q18_5.value == "false") {
+        dung18++;
+    }
+    
+    let q18_6 = document.querySelector('input[name="q18_6"]:checked');
+    if(q18_6 && q18_6.value == "false") {
+        dung18++;
+    }
+    
+    let q18_7 = document.querySelector('input[name="q18_7"]:checked');
+    if(q18_7 && q18_7.value == "false") {
+        dung18++;
+    }
+    
+    let q18_8 = document.querySelector('input[name="q18_8"]:checked');
+    if(q18_8 && q18_8.value == "true") {
+        dung18++;
+    }
+    
+    let q18_9 = document.querySelector('input[name="q18_9"]:checked');
+    if(q18_9 && q18_9.value == "false") {
+        dung18++;
+    }
+    
+    let q18_10 = document.querySelector('input[name="q18_10"]:checked');
+    if(q18_10 && q18_10.value == "false") {
+        dung18++;
+    }
+    
+    let q18_11 = document.querySelector('input[name="q18_11"]:checked');
+    if(q18_11 && q18_11.value == "false") {
+        dung18++;
+    }
+    
+    if(dung18 == 1) diem += 0.1;
+    if(dung18 == 2) diem += 0.25;
+    if(dung18 == 3) diem += 0.5;
+    if(dung18 == 4) diem += 1;
+    
+    let dung19 = 0;
+    
+    let q19_0 = document.querySelector('input[name="q19_0"]:checked');
+    if(q19_0 && q19_0.value == "true") {
+        dung19++;
+    }
+    
+    let q19_1 = document.querySelector('input[name="q19_1"]:checked');
+    if(q19_1 && q19_1.value == "false") {
+        dung19++;
+    }
+    
+    let q19_2 = document.querySelector('input[name="q19_2"]:checked');
+    if(q19_2 && q19_2.value == "false") {
+        dung19++;
+    }
+    
+    let q19_3 = document.querySelector('input[name="q19_3"]:checked');
+    if(q19_3 && q19_3.value == "false") {
+        dung19++;
+    }
+    
+    let q19_4 = document.querySelector('input[name="q19_4"]:checked');
+    if(q19_4 && q19_4.value == "false") {
+        dung19++;
+    }
+    
+    let q19_5 = document.querySelector('input[name="q19_5"]:checked');
+    if(q19_5 && q19_5.value == "false") {
+        dung19++;
+    }
+    
+    let q19_6 = document.querySelector('input[name="q19_6"]:checked');
+    if(q19_6 && q19_6.value == "false") {
+        dung19++;
+    }
+    
+    let q19_7 = document.querySelector('input[name="q19_7"]:checked');
+    if(q19_7 && q19_7.value == "false") {
+        dung19++;
+    }
+    
+    if(dung19 == 1) diem += 0.1;
+    if(dung19 == 2) diem += 0.25;
+    if(dung19 == 3) diem += 0.5;
+    if(dung19 == 4) diem += 1;
+    
+    document.getElementById("ketqua").innerHTML = "Điểm: " + diem.toFixed(2);
+}
+</script>
+</head>
+<body>
+<div class="container">
+<h2>1-B18.tex</h2><div class='question'><b>Câu 1.</b> $%[1D6N1-1]%::Cau 1::
+Tính giá trị biểu thức P=(3-2\sqrt{2})^{1\,414}(2\sqrt{2}+3)^{1\,415}.$</div>
+                <div class="answer">
+                <input type="radio" name="q0" value="0">
+                {P=-1}
+                </div>
+                
+                <div class="answer">
+                <input type="radio" name="q0" value="1">
+                ${P=2\sqrt{2}+3}$
+                </div>
+                
+                <div class="answer">
+                <input type="radio" name="q0" value="2">
+                ${P=3-2\sqrt{2}}$
+                </div>
+                
+                <div class="answer">
+                <input type="radio" name="q0" value="3">
+                {P=1}
+                </div>
+                <div class='question'><b>Câu 2.</b> $%[1D6N1-2]%::Cau 2::
+Viết biểu thức P=\dfrac{a^2{a^{\frac{5}{2}}}\sqrt[3]{a^4}}{\sqrt[6]{a^7}}, (a>0) dưới dạng lũy thừa với số mũ hữu tỉ.$</div>
+                <div class="answer">
+                <input type="radio" name="q1" value="0">
+                {P=a^5}
+                </div>
+                
+                <div class="answer">
+                <input type="radio" name="q1" value="1">
+                ${P=a^{\frac{14}{3}}}$
+                </div>
+                
+                <div class="answer">
+                <input type="radio" name="q1" value="2">
+                {P=a^4}
+                </div>
+                
+                <div class="answer">
+                <input type="radio" name="q1" value="3">
+                ${P=a^{\frac{13}{3}}}$
+                </div>
+                <div class='question'><b>Câu 3.</b> $%[1D6H1-4]%::Cau 3::
+So sánh ba số: (0{,}2)^{0{,}3}, (0{,}7)^{3{,}2} và \sqrt{3}^{0{,}2} ta được$</div>
+                <div class="answer">
+                <input type="radio" name="q2" value="0">
+                ${(0{,}7)^{3{,}2}<(0{,}2)^{0{,}3}<\sqrt{3}^{0{,}2}}$
+                </div>
+                
+                <div class="answer">
+                <input type="radio" name="q2" value="1">
+                ${(0{,}2)^{0{,}3}<(0{,}7)^{3{,}2}<\sqrt{3}^{0{,}2}}$
+                </div>
+                
+                <div class="answer">
+                <input type="radio" name="q2" value="2">
+                ${\sqrt{3}^{0{,}2}<(0{,}2)^{0{,}3}<(0{,}7)^{3{,}2}}$
+                </div>
+                
+                <div class="answer">
+                <input type="radio" name="q2" value="3">
+                ${(0{,}2)^{0{,}3}<\sqrt{3}^{0{,}2}<(0{,}7)^{3{,}2}}$
+                </div>
+                <div class='question'><b>Câu 4.</b> $%[1D6N1-1]%::Cau 4::
+Biểu thức K=\sqrt[3]{\dfrac{2}{3}\sqrt[3]{\dfrac{2}{3}\sqrt{\dfrac{2}{3}}}} viết dưới dạng luỹ thừa với số mũ hữu tỉ là$</div>
+                <div class="answer">
+                <input type="radio" name="q3" value="0">
+                ${(\dfrac{2}{3})^{\frac{5}{18}}}$
+                </div>
+                
+                <div class="answer">
+                <input type="radio" name="q3" value="1">
+                ${(\dfrac{2}{3})^{\frac{1}{2}}}$
+                </div>
+                
+                <div class="answer">
+                <input type="radio" name="q3" value="2">
+                ${(\dfrac{2}{3})^{\frac{1}{8}}}$
+                </div>
+                
+                <div class="answer">
+                <input type="radio" name="q3" value="3">
+                ${(\dfrac{2}{3})^{\frac{1}{6}}}$
+                </div>
+                <div class='question'><b>Câu 5.</b> %[1D6N1-4]%::Cau 5::
+Cho a>1. Mệnh đề nào sau đây đúng?</div>
+                <div class="answer">
+                <input type="radio" name="q4" value="0">
+                ${a^{-\sqrt{3}}>\dfrac{1}{a^{\sqrt{5}}}}$
+                </div>
+                
+                <div class="answer">
+                <input type="radio" name="q4" value="1">
+                ${\dfrac{\sqrt[3]{a^2}}{a}>1}$
+                </div>
+                
+                <div class="answer">
+                <input type="radio" name="q4" value="2">
+                ${a^{\frac{1}{3}}>\sqrt{a}}$
+                </div>
+                
+                <div class="answer">
+                <input type="radio" name="q4" value="3">
+                ${\dfrac{1}{a^{2\,018}}<\dfrac{1}{a^{2\,019}}}$
+                </div>
+                <div class='question'><b>Câu 6.</b> $%[1D6N1-2]%::Cau 6::
+Biểu thức T=\sqrt[5]{a\sqrt{a}} với a>0. Viết biểu thức T dưới dạng luỹ thừa với số mũ hữu tỉ là$</div>
+                <div class="answer">
+                <input type="radio" name="q5" value="0">
+                ${a^{\frac{3}{5}}}$
+                </div>
+                
+                <div class="answer">
+                <input type="radio" name="q5" value="1">
+                ${a^{\frac{2}{15}}}$
+                </div>
+                
+                <div class="answer">
+                <input type="radio" name="q5" value="2">
+                ${a^{\frac{4}{15}}}$
+                </div>
+                
+                <div class="answer">
+                <input type="radio" name="q5" value="3">
+                ${a^{\frac{3}{10}}}$
+                </div>
+                <div class='question'><b>Câu 7.</b> $%[1D6N1-2]%::Cau 7::
+Cho biểu thức P=\sqrt{x}\sqrt[3]{x}\sqrt[6]{x^4}, (x>0). Mệnh đề nào dưới đây đúng?$</div>
+                <div class="answer">
+                <input type="radio" name="q6" value="0">
+                ${P=x^{\frac{2}{3}}}$
+                </div>
+                
+                <div class="answer">
+                <input type="radio" name="q6" value="1">
+                ${P=x^{\frac{5}{2}}}$
+                </div>
+                
+                <div class="answer">
+                <input type="radio" name="q6" value="2">
+                ${P=x^{\frac{3}{2}}}$
+                </div>
+                
+                <div class="answer">
+                <input type="radio" name="q6" value="3">
+                ${P=x^{\frac{2}{5}}}$
+                </div>
+                <div class='question'><b>Câu 8.</b> $%[1D6H1-2]%::Cau 8::
+Đơn giản biểu thức A=(1-2\sqrt{\dfrac{b}{a}}+\dfrac{b}{a}):(a^{\frac{1}{2}}-b^{\frac{1}{2}})^{2}, (a;b>0) ta được$</div>
+                <div class="answer">
+                <input type="radio" name="q7" value="0">
+                {A=a-b}
+                </div>
+                
+                <div class="answer">
+                <input type="radio" name="q7" value="1">
+                {A=a}
+                </div>
+                
+                <div class="answer">
+                <input type="radio" name="q7" value="2">
+                ${A=\dfrac{1}{a}}$
+                </div>
+                
+                <div class="answer">
+                <input type="radio" name="q7" value="3">
+                {A=a+b}
+                </div>
+                <div class='question'><b>Câu 9.</b> $%[1D6V1-2]%::Cau 9::
+Rút gọn biểu thức P=(\sqrt[3]{9+\sqrt{80}})^{2\,023} (3-\sqrt[3]{9+\sqrt{80}})^{2024}.$</div>
+                <div class="answer">
+                <input type="radio" name="q8" value="0">
+                {P=1}
+                </div>
+                
+                <div class="answer">
+                <input type="radio" name="q8" value="1">
+                ${P=\sqrt[3]{9+\sqrt{80}}}$
+                </div>
+                
+                <div class="answer">
+                <input type="radio" name="q8" value="2">
+                ${P=\sqrt[3]{9-\sqrt{80}}}$
+                </div>
+                
+                <div class="answer">
+                <input type="radio" name="q8" value="3">
+                ${P=(\sqrt[3]{9+\sqrt{80}})^{4\,047}}$
+                </div>
+                <div class='question'><b>Câu 10.</b> %[1D6N1-2]%::Cau 10::
+Cho các số thực dương x, a, b. Khẳng định nào dưới đây đúng?</div>
+                <div class="answer">
+                <input type="radio" name="q9" value="0">
+                {(x^a)^b=x^{ab}}
+                </div>
+                
+                <div class="answer">
+                <input type="radio" name="q9" value="1">
+                {(x^a)^b=x^{a+b}}
+                </div>
+                
+                <div class="answer">
+                <input type="radio" name="q9" value="2">
+                ${(x^a)^b=x^{\frac{b}{a}}}$
+                </div>
+                
+                <div class="answer">
+                <input type="radio" name="q9" value="3">
+                {(x^a)^b=x^{a^b}}
+                </div>
+                <div class='question'><b>Câu 11.</b> %[1D6N1-2]%::Cau 11::
+Cho a>0; a\ne 1; m, n\in \mathbb{Z}; n\ne 0. Chọn đẳng thức đúng.</div>
+                <div class="answer">
+                <input type="radio" name="q10" value="0">
+                {(a^m)^n=a^{m+n}}
+                </div>
+                
+                <div class="answer">
+                <input type="radio" name="q10" value="1">
+                ${a^{\frac{m}{n}}=\sqrt[n]{a^m}}$
+                </div>
+                
+                <div class="answer">
+                <input type="radio" name="q10" value="2">
+                ${a^{\frac{m}{n}}=\sqrt[m]{a^n}}$
+                </div>
+                
+                <div class="answer">
+                <input type="radio" name="q10" value="3">
+                ${a^m a^n=a^{m\cdot n}}$
+                </div>
+                <div class='question'><b>Câu 12.</b> $%[1D6N1-2]%::Cau 12::
+Cho x, y là hai số thực dương khác 1 và \alpha, \beta là hai số thực tuỳ ý. Mệnh đề nào sau đây là \textbf{sai}?$</div>
+                <div class="answer">
+                <input type="radio" name="q11" value="0">
+                ${\dfrac{x^{\alpha}}{y^{\beta}}=(\dfrac{x}{y})^{\alpha -\beta}}$
+                </div>
+                
+                <div class="answer">
+                <input type="radio" name="q11" value="1">
+                ${x^{\alpha}y^{\alpha}=(xy)^{\alpha}}$
+                </div>
+                
+                <div class="answer">
+                <input type="radio" name="q11" value="2">
+                ${x^{\alpha}x^{\beta}=x^{\alpha +\beta}}$
+                </div>
+                
+                <div class="answer">
+                <input type="radio" name="q11" value="3">
+                ${\dfrac{x^{\alpha}}{y^{\alpha}}=(\dfrac{x}{y})^{\alpha}}$
+                </div>
+                <div class='question'><b>Câu 13.</b> $%[1D6H1-2]%::Cau 1::
+Cho a>0, b>0 và hàm số f(x)=\dfrac{9^x}{9^x+3}. Biết m, n là các số thực thỏa mãn \sqrt{a}\sqrt[5]{a^2\sqrt{a}}=a^m, \dfrac{b^{\frac{4}{3}}(b^{\frac{-1}{3}}+b^{\frac{2}{3}})}{b^{\frac{1}{4}}(b^{\frac{3}{4}}+b^{\frac{-1}{4}})}=b^n. Các mệnh đề sau đúng hay sai?$</div>
+                <div class="answer">
+                <input type="radio" name="q12" value="0">
+                TF
+                </div>
+                
+                <div class="answer">
+                <input type="radio" name="q12" value="1">
+                {f(0)=0}
+                </div>
+                
+                <div class="answer">
+                <input type="radio" name="q12" value="2">
+                {m\in \mathbb{Z}}
+                </div>
+                
+                <div class="answer">
+                <input type="radio" name="q12" value="3">
+                {m=n}
+{Nếu f(m-a)+f(n-b)=2 thì f(a^m)+f(b^n)=0}
+                </div>
+                <div class='question'><b>Câu 14.</b> %[1D6V1-4]%::Cau 2::
+Cho a, b là số thực dương và x,y\in \mathbb{R}. Các mệnh đề sau đúng hay sai?</div>
+                <div class="answer">
+                <input type="radio" name="q13" value="0">
+                TF
+                </div>
+                
+                <div class="answer">
+                <input type="radio" name="q13" value="1">
+                {(a^x)^y=a^{x^y}}
+                </div>
+                
+                <div class="answer">
+                <input type="radio" name="q13" value="2">
+                ${Nếu (\sqrt{2}-1)^x<(\sqrt{2}-1)^y thì x<y}$
+                </div>
+                
+                <div class="answer">
+                <input type="radio" name="q13" value="3">
+                ${Rút gọn P=\dfrac{a^{\sqrt{5}+1}a^{2-\sqrt{5}}}{(a^{\sqrt{2}-2})^{\sqrt{2}+2}} ta được P=a^5}
+{Nếu f(x)=\dfrac{9^x-2}{9^x+3} thì S=f(\dfrac{1}{2\,023})+f(\dfrac{2}{2\,023})+\cdots+f(\dfrac{2\,022}{2\,023})=\dfrac{1\,011}{3}}$
+                </div>
+                <div class='question'><b>Câu 15.</b> %[1D6H1-2]%::Cau 3::
+Cho a=2. Xét xem mỗi mệnh đề sau đúng hay sai?</div>
+                <div class="answer">
+                <input type="radio" name="q14" value="0">
+                TF
+                </div>
+                
+                <div class="answer">
+                <input type="radio" name="q14" value="1">
+                {a^3=8}
+                </div>
+                
+                <div class="answer">
+                <input type="radio" name="q14" value="2">
+                ${a^{-1}=\dfrac{1}{a}}$
+                </div>
+                
+                <div class="answer">
+                <input type="radio" name="q14" value="3">
+                ${a^{\frac{1}{2}}\cdot a^{\frac{3}{2}}=a^3}
+{Viết biểu thức \dfrac{\sqrt{2\sqrt[3]{4}}}{16^{0{,}75}} về dạng lũy thừa a^m ta được m=-\dfrac{13}{6}}$
+                </div>
+                <div class='question'><b>Câu 16.</b> %[1D6H1-4]%::Cau 4::
+Cho a>0. Xét xem mỗi mệnh đề sau đúng hay sai?</div>
+                <div class="answer">
+                <input type="radio" name="q15" value="0">
+                TF
+                </div>
+                
+                <div class="answer">
+                <input type="radio" name="q15" value="1">
+                ${Luỹ thừa của a với số mũ vô tỉ x được định nghĩa là a^x=\lim {a^{r_n}} với (r_n) là dãy số hữu tỉ sao cho \lim r_n=x}$
+                </div>
+                
+                <div class="answer">
+                <input type="radio" name="q15" value="2">
+                {Nếu a^x=a^y thì luôn suy ra được x=y}
+                </div>
+                
+                <div class="answer">
+                <input type="radio" name="q15" value="3">
+                ${Nếu a^x>a^y thì luôn suy ra được x>y}
+{Đơn giản biểu thức P=a^{\sqrt{2}}{(\dfrac{1}{a})^{\sqrt{2}-1}} được kết quả là P=a^{\sqrt{2}}}$
+                </div>
+                <div class='question'><b>Câu 17.</b> $%[1D6N1-1]%::Cau 1::
+Tính giá trị biểu thức P=(3-2\sqrt{2})^{1\,414}(2\sqrt{2}+3)^{1\,415}.
+\choice
+{P=-1}
+{P=2\sqrt{2}+3}
+{P=3-2\sqrt{2}}
+{P=1}
+\loigiai{
+Ta có
+\allowdisplaybreaks
+ \begin{aligned}[t] 
+  P&= (3-2\sqrt{2})^{1\,414}(2\sqrt{2}+3)^{1\,415}=(3+2\sqrt{2})[(3-2\sqrt{2})(3+2\sqrt{2})]^{1\,414}\\
+	&= (3+2\sqrt{2})(9-8)^{1\,414}=3+2\sqrt{2}.
+\end{aligned}
+}
+\end{ex}
+
+\begin{ex}%[1D6N1-2]%::Cau 2::
+Viết biểu thức P=\dfrac{a^2{a^{\frac{5}{2}}}\sqrt[3]{a^4}}{\sqrt[6]{a^7}}, (a>0) dưới dạng lũy thừa với số mũ hữu tỉ.
+\choice
+{P=a^5}
+{P=a^{\frac{14}{3}}}
+{P=a^4}
+{P=a^{\frac{13}{3}}}
+\loigiai{
+Ta có P=\dfrac{a^2{a^{\frac{5}{2}}}\sqrt[3]{a^4}}{\sqrt[6]{a^7}}
+=\dfrac{a^2{a^{\frac{5}{2}}}a^{\frac{4}{3}}}{a^{\frac{7}{6}}}=a^{2+\frac{5}{2}+\frac{4}{3}-\frac{7}{6}}=a^{\frac{14}{3}}.
+}
+\end{ex}
+
+\begin{ex}%[1D6H1-4]%::Cau 3::
+So sánh ba số: (0{,}2)^{0{,}3}, (0{,}7)^{3{,}2} và \sqrt{3}^{0{,}2} ta được
+\choice
+{(0{,}7)^{3{,}2}<(0{,}2)^{0{,}3}<\sqrt{3}^{0{,}2}}
+{(0{,}2)^{0{,}3}<(0{,}7)^{3{,}2}<\sqrt{3}^{0{,}2}}
+{\sqrt{3}^{0{,}2}<(0{,}2)^{0{,}3}<(0{,}7)^{3{,}2}}
+{(0{,}2)^{0{,}3}<\sqrt{3}^{0{,}2}<(0{,}7)^{3{,}2}}
+\loigiai{
+Ta có (0{,}2)^{0{,}3}=(0{,}2)^{\frac{3}{10}}=[(0{,}2)^3 ]^{\frac{1}{10}}=(0{,}008)^{\frac{1}{10}}.\\
+(0{,}7)^{3{,}2}=(0{,}7)^{\frac{32}{10}}=[(0{,}7)^{32} ]^{\frac{1}{10}}; \sqrt{3}^{0{,}2}=3^{\frac{1}{2}\cdot\frac{2}{10}}=3^{\frac{1}{10}}.\\
+Do (0{,}7)^{32}<0{,}008<3 nên (0{,}7)^{3{,}2}<(0{,}2)^{0{,}3}<\sqrt{3}^{0{,}2}.}
+\end{ex}
+
+\begin{ex}%[1D6N1-1]%::Cau 4::
+Biểu thức K=\sqrt[3]{\dfrac{2}{3}\sqrt[3]{\dfrac{2}{3}\sqrt{\dfrac{2}{3}}}} viết dưới dạng luỹ thừa với số mũ hữu tỉ là
+\choice
+{(\dfrac{2}{3})^{\frac{5}{18}}}
+{(\dfrac{2}{3})^{\frac{1}{2}}}
+{(\dfrac{2}{3})^{\frac{1}{8}}}
+{(\dfrac{2}{3})^{\frac{1}{6}}}
+\loigiai{
+Coi X=\dfrac{2}{3}. Theo nguyên tắc ``Chia cộng'' ta có\\
+K=\sqrt[3]{X\sqrt[3]{X\sqrt{X}}}=\sqrt[3]{X\sqrt[3]{X\cdot X^{\frac{1}{2}}}}=\sqrt[3]{X\sqrt[3]{X^{\frac{3}{2}}}}=\sqrt[3]{X\cdot X^{\frac{1}{2}}}=\sqrt[3]{X^{\frac{3}{2}}}=X^{\frac{1}{2}}.
+}
+\end{ex}
+
+\begin{ex}%[1D6N1-4]%::Cau 5::
+Cho a>1. Mệnh đề nào sau đây đúng?
+\choice
+{a^{-\sqrt{3}}>\dfrac{1}{a^{\sqrt{5}}}}
+{\dfrac{\sqrt[3]{a^2}}{a}>1}
+{a^{\frac{1}{3}}>\sqrt{a}}
+{\dfrac{1}{a^{2\,018}}<\dfrac{1}{a^{2\,019}}}
+\loigiai{
+Ta có \dfrac{1}{a^{\sqrt{5}}}=a^{-\sqrt{5}}.\\
+Lại có \{\begin{aligned}
+& -\sqrt{3}>-\sqrt{5} \\
+& a>1 \\
+\end{aligned} .\Rightarrow a^{-\sqrt{3}}>a^{-\sqrt{5}}\Rightarrow a^{-\sqrt{3}}>\dfrac{1}{a^{\sqrt{5}}}.}
+\end{ex}
+
+\begin{ex}%[1D6N1-2]%::Cau 6::
+Biểu thức T=\sqrt[5]{a\sqrt{a}} với a>0. Viết biểu thức T dưới dạng luỹ thừa với số mũ hữu tỉ là
+\choice
+{a^{\frac{3}{5}}}
+{a^{\frac{2}{15}}}
+{a^{\frac{4}{15}}}
+{a^{\frac{3}{10}}}
+\loigiai{
+Ta có T=\sqrt[5]{a\sqrt{a}}=(a\cdot a^{\frac{1}{2}})^{\frac{1}{5}}=(a^{\frac{3}{2}})^{\frac{1}{5}}=a^{\frac{3}{2}\cdot \frac{1}{5}}=a^{\frac{3}{10}}.
+}
+\end{ex}
+
+\begin{ex}%[1D6N1-2]%::Cau 7::
+Cho biểu thức P=\sqrt{x}\sqrt[3]{x}\sqrt[6]{x^4}, (x>0). Mệnh đề nào dưới đây đúng?
+\choice
+{P=x^{\frac{2}{3}}}
+{P=x^{\frac{5}{2}}}
+{P=x^{\frac{3}{2}}}
+{P=x^{\frac{2}{5}}}
+\loigiai{
+Ta có P=\sqrt{x}\sqrt[3]{x}\sqrt[6]{x^4}=x^{\frac{1}{2}}\cdot x^{\frac{1}{3}} \cdot x^{\frac{4}{6}}=x^{\frac{1}{2}+\frac{1}{3}+\frac{4}{6}}=x^{\frac{3}{2}}.
+}
+\end{ex}
+
+\begin{ex}%[1D6H1-2]%::Cau 8::
+Đơn giản biểu thức A=(1-2\sqrt{\dfrac{b}{a}}+\dfrac{b}{a}):(a^{\frac{1}{2}}-b^{\frac{1}{2}})^{2}, (a;b>0) ta được
+\choice
+{A=a-b}
+{A=a}
+{A=\dfrac{1}{a}}
+{A=a+b}
+\loigiai{
+Ta có A={(1-\sqrt{\dfrac{b}{a}})^2}:(\sqrt{a}-\sqrt{b})^2=(\dfrac{~\sqrt{a}-\sqrt{b}}{\sqrt{a}})^2:(\sqrt{a}-\sqrt{b})^2=\dfrac{1}{a}.}
+\end{ex}
+
+\begin{ex}%[1D6V1-2]%::Cau 9::
+Rút gọn biểu thức P=(\sqrt[3]{9+\sqrt{80}})^{2\,023} (3-\sqrt[3]{9+\sqrt{80}})^{2024}.
+\choice
+{P=1}
+{P=\sqrt[3]{9+\sqrt{80}}}
+{P=\sqrt[3]{9-\sqrt{80}}}
+{P=(\sqrt[3]{9+\sqrt{80}})^{4\,047}}
+\loigiai{
+	Đặt x=\sqrt[3]{9+\sqrt{80}}+\sqrt[3]{9-\sqrt{80}}. \\
+	Suy ra
+	\allowdisplaybreaks
+	 \begin{aligned}[t] 
+		x^3 &= 9+\sqrt{80}+3(\sqrt[3]{9+\sqrt{80}})^2 \sqrt[3]{9-\sqrt{80}}+3 \sqrt[3]{9+\sqrt{80}}(\sqrt[3]{9-\sqrt{80}})^2+9-\sqrt{80}\\
+		&= 18+3 \sqrt[3]{9+\sqrt{80}} \cdot \sqrt[3]{9-\sqrt{80}}(\sqrt[3]{9+\sqrt{80}}+\sqrt[3]{9-\sqrt{80}})\\
+		&= 18+3 \sqrt[3]{9+\sqrt{80}} \cdot \sqrt[3]{9-\sqrt{80}}(\sqrt[3]{9+\sqrt{80}}+\sqrt[3]{9-\sqrt{80}}) \\
+		&=18+3 x \sqrt[3]{9+\sqrt{80}} \cdot \sqrt[3]{9-\sqrt{80}}=18+3x.
+	\end{aligned}
+Do đó, x^3-3x-18=0 \Leftrightarrow(x-3)(x^2+3x+6)=0.\\
+Ta được x=3 do x^2+3x+6=(x+\dfrac{3}{2})^2+\dfrac{15}{4}>0 với mọi số thực x.\\
+Suy ra 3-\sqrt[3]{9+\sqrt{80}}=\sqrt[3]{9-\sqrt{80}}.\\
+Ta có
+\allowdisplaybreaks
+ \begin{aligned}[t] 
+	P &= (\sqrt[3]{9+\sqrt{80}})^{2023} (3-\sqrt[3]{9+\sqrt{80}})^{2024}\\
+	&= (\sqrt[3]{9+\sqrt{80}})^{2023} (\sqrt[3]{9-\sqrt{80}})^{2024}\\
+	&= (\sqrt[3]{9+\sqrt{80}} \cdot \sqrt[3]{9-\sqrt{80}})^{2023} \sqrt[3]{9-\sqrt{80}}\\
+	&=(\sqrt[3]{1}) \sqrt[3]{9-\sqrt{80}}=\sqrt[3]{9-\sqrt{80}}.
+\end{aligned}
+}
+\end{ex}
+
+\begin{ex}%[1D6N1-2]%::Cau 10::
+Cho các số thực dương x, a, b. Khẳng định nào dưới đây đúng?
+\choice
+{(x^a)^b=x^{ab}}
+{(x^a)^b=x^{a+b}}
+{(x^a)^b=x^{\frac{b}{a}}}
+{(x^a)^b=x^{a^b}}
+\loigiai{
+Chỉ có (x^a)^b=x^{ab} đúng.
+}
+\end{ex}
+
+\begin{ex}%[1D6N1-2]%::Cau 11::
+Cho a>0; a\ne 1; m, n\in \mathbb{Z}; n\ne 0. Chọn đẳng thức đúng.
+\choice
+{(a^m)^n=a^{m+n}}
+{a^{\frac{m}{n}}=\sqrt[n]{a^m}}
+{a^{\frac{m}{n}}=\sqrt[m]{a^n}}
+{a^m a^n=a^{m\cdot n}}
+\loigiai{
+Chỉ có a^{\frac{m}{n}}=\sqrt[n]{a^m} đúng.
+}
+\end{ex}
+
+\begin{ex}%[1D6N1-2]%::Cau 12::
+Cho x, y là hai số thực dương khác 1 và \alpha, \beta là hai số thực tuỳ ý. Mệnh đề nào sau đây là \textbf{sai}?
+\choice
+{\dfrac{x^{\alpha}}{y^{\beta}}=(\dfrac{x}{y})^{\alpha -\beta}}
+{x^{\alpha}y^{\alpha}=(xy)^{\alpha}}
+{x^{\alpha}x^{\beta}=x^{\alpha +\beta}}
+{\dfrac{x^{\alpha}}{y^{\alpha}}=(\dfrac{x}{y})^{\alpha}}
+\loigiai{
+\dfrac{x^{\alpha}}{y^{\beta}}=(\dfrac{x}{y})^{\alpha -\beta} là một khẳng định sai.
+}
+\end{ex}
+
+\Closesolutionfile{ans}
+\indapan{6}{ans/ans-1-B18-1}
+
+\cauds
+Học sinh trả lời từ câu 1 đến câu 4. Trong mỗi ý a), b), c), d) ở mỗi câu, học sinh chọn \textbf{đúng} hoặc \textbf{sai}.
+\Opensolutionfile{ans}[ans/ans-1-B18-2]
+
+\begin{ex}%[1D6H1-2]%::Cau 1::
+Cho a>0, b>0 và hàm số f(x)=\dfrac{9^x}{9^x+3}. Biết m, n là các số thực thỏa mãn \sqrt{a}\sqrt[5]{a^2\sqrt{a}}=a^m, \dfrac{b^{\frac{4}{3}}(b^{\frac{-1}{3}}+b^{\frac{2}{3}})}{b^{\frac{1}{4}}(b^{\frac{3}{4}}+b^{\frac{-1}{4}})}=b^n. Các mệnh đề sau đúng hay sai?$</div>
+                <div class="answer">f(0)=0</div>
+                <div class="answer">
+                <input type="radio" name="q16_0" value="true"> Đúng
+                <input type="radio" name="q16_0" value="false"> Sai
+                </div>
+                
+                <div class="answer">m\in \mathbb{Z</div>
+                <div class="answer">
+                <input type="radio" name="q16_1" value="true"> Đúng
+                <input type="radio" name="q16_1" value="false"> Sai
+                </div>
+                
+                <div class="answer">m=n</div>
+                <div class="answer">
+                <input type="radio" name="q16_2" value="true"> Đúng
+                <input type="radio" name="q16_2" value="false"> Sai
+                </div>
+                
+                <div class="answer">Nếu f(m-a)+f(n-b)=2 thì f(a^m)+f(b^n)=0</div>
+                <div class="answer">
+                <input type="radio" name="q16_3" value="true"> Đúng
+                <input type="radio" name="q16_3" value="false"> Sai
+                </div>
+                <div class='question'><b>Câu 18.</b> %[1D6V1-4]%::Cau 2::
+Cho a, b là số thực dương và x,y\in \mathbb{R}. Các mệnh đề sau đúng hay sai?</div>
+                <div class="answer">(a^x)^y=a^{x^y</div>
+                <div class="answer">
+                <input type="radio" name="q17_0" value="true"> Đúng
+                <input type="radio" name="q17_0" value="false"> Sai
+                </div>
+                
+                <div class="answer">$Nếu (\sqrt{2$</div>
+                <div class="answer">
+                <input type="radio" name="q17_1" value="true"> Đúng
+                <input type="radio" name="q17_1" value="false"> Sai
+                </div>
+                
+                <div class="answer">2</div>
+                <div class="answer">
+                <input type="radio" name="q17_2" value="true"> Đúng
+                <input type="radio" name="q17_2" value="false"> Sai
+                </div>
+                
+                <div class="answer">$Rút gọn P=\dfrac{a^{\sqrt{5$</div>
+                <div class="answer">
+                <input type="radio" name="q17_3" value="true"> Đúng
+                <input type="radio" name="q17_3" value="false"> Sai
+                </div>
+                
+                <div class="answer">$2-\sqrt{5$</div>
+                <div class="answer">
+                <input type="radio" name="q17_4" value="true"> Đúng
+                <input type="radio" name="q17_4" value="false"> Sai
+                </div>
+                
+                <div class="answer">$(a^{\sqrt{2$</div>
+                <div class="answer">
+                <input type="radio" name="q17_5" value="true"> Đúng
+                <input type="radio" name="q17_5" value="false"> Sai
+                </div>
+                
+                <div class="answer">$\sqrt{2$</div>
+                <div class="answer">
+                <input type="radio" name="q17_6" value="true"> Đúng
+                <input type="radio" name="q17_6" value="false"> Sai
+                </div>
+                
+                <div class="answer">$Nếu f(x)=\dfrac{9^x-2$</div>
+                <div class="answer">
+                <input type="radio" name="q17_7" value="true"> Đúng
+                <input type="radio" name="q17_7" value="false"> Sai
+                </div>
+                
+                <div class="answer">9^x+3</div>
+                <div class="answer">
+                <input type="radio" name="q17_8" value="true"> Đúng
+                <input type="radio" name="q17_8" value="false"> Sai
+                </div>
+                
+                <div class="answer">1</div>
+                <div class="answer">
+                <input type="radio" name="q17_9" value="true"> Đúng
+                <input type="radio" name="q17_9" value="false"> Sai
+                </div>
+                
+                <div class="answer">2\,023</div>
+                <div class="answer">
+                <input type="radio" name="q17_10" value="true"> Đúng
+                <input type="radio" name="q17_10" value="false"> Sai
+                </div>
+                
+                <div class="answer">2</div>
+                <div class="answer">
+                <input type="radio" name="q17_11" value="true"> Đúng
+                <input type="radio" name="q17_11" value="false"> Sai
+                </div>
+                
+                <div class="answer">2\,023</div>
+                <div class="answer">
+                <input type="radio" name="q17_12" value="true"> Đúng
+                <input type="radio" name="q17_12" value="false"> Sai
+                </div>
+                
+                <div class="answer">2\,022</div>
+                <div class="answer">
+                <input type="radio" name="q17_13" value="true"> Đúng
+                <input type="radio" name="q17_13" value="false"> Sai
+                </div>
+                
+                <div class="answer">2\,023</div>
+                <div class="answer">
+                <input type="radio" name="q17_14" value="true"> Đúng
+                <input type="radio" name="q17_14" value="false"> Sai
+                </div>
+                
+                <div class="answer">1\,011</div>
+                <div class="answer">
+                <input type="radio" name="q17_15" value="true"> Đúng
+                <input type="radio" name="q17_15" value="false"> Sai
+                </div>
+                
+                <div class="answer">3</div>
+                <div class="answer">
+                <input type="radio" name="q17_16" value="true"> Đúng
+                <input type="radio" name="q17_16" value="false"> Sai
+                </div>
+                <div class='question'><b>Câu 19.</b> %[1D6H1-2]%::Cau 3::
+Cho a=2. Xét xem mỗi mệnh đề sau đúng hay sai?</div>
+                <div class="answer">a^3=8</div>
+                <div class="answer">
+                <input type="radio" name="q18_0" value="true"> Đúng
+                <input type="radio" name="q18_0" value="false"> Sai
+                </div>
+                
+                <div class="answer">a^{-1</div>
+                <div class="answer">
+                <input type="radio" name="q18_1" value="true"> Đúng
+                <input type="radio" name="q18_1" value="false"> Sai
+                </div>
+                
+                <div class="answer">1</div>
+                <div class="answer">
+                <input type="radio" name="q18_2" value="true"> Đúng
+                <input type="radio" name="q18_2" value="false"> Sai
+                </div>
+                
+                <div class="answer">a</div>
+                <div class="answer">
+                <input type="radio" name="q18_3" value="true"> Đúng
+                <input type="radio" name="q18_3" value="false"> Sai
+                </div>
+                
+                <div class="answer">$a^{\frac{1$</div>
+                <div class="answer">
+                <input type="radio" name="q18_4" value="true"> Đúng
+                <input type="radio" name="q18_4" value="false"> Sai
+                </div>
+                
+                <div class="answer">2</div>
+                <div class="answer">
+                <input type="radio" name="q18_5" value="true"> Đúng
+                <input type="radio" name="q18_5" value="false"> Sai
+                </div>
+                
+                <div class="answer">$\frac{3$</div>
+                <div class="answer">
+                <input type="radio" name="q18_6" value="true"> Đúng
+                <input type="radio" name="q18_6" value="false"> Sai
+                </div>
+                
+                <div class="answer">2</div>
+                <div class="answer">
+                <input type="radio" name="q18_7" value="true"> Đúng
+                <input type="radio" name="q18_7" value="false"> Sai
+                </div>
+                
+                <div class="answer">$Viết biểu thức \dfrac{\sqrt{2\sqrt[3]{4$</div>
+                <div class="answer">
+                <input type="radio" name="q18_8" value="true"> Đúng
+                <input type="radio" name="q18_8" value="false"> Sai
+                </div>
+                
+                <div class="answer">16^{0{,</div>
+                <div class="answer">
+                <input type="radio" name="q18_9" value="true"> Đúng
+                <input type="radio" name="q18_9" value="false"> Sai
+                </div>
+                
+                <div class="answer">13</div>
+                <div class="answer">
+                <input type="radio" name="q18_10" value="true"> Đúng
+                <input type="radio" name="q18_10" value="false"> Sai
+                </div>
+                
+                <div class="answer">6</div>
+                <div class="answer">
+                <input type="radio" name="q18_11" value="true"> Đúng
+                <input type="radio" name="q18_11" value="false"> Sai
+                </div>
+                <div class='question'><b>Câu 20.</b> %[1D6H1-4]%::Cau 4::
+Cho a>0. Xét xem mỗi mệnh đề sau đúng hay sai?</div>
+                <div class="answer">$Luỹ thừa của a với số mũ vô tỉ x được định nghĩa là a^x=\lim {a^{r_n$</div>
+                <div class="answer">
+                <input type="radio" name="q19_0" value="true"> Đúng
+                <input type="radio" name="q19_0" value="false"> Sai
+                </div>
+                
+                <div class="answer">Nếu a^x=a^y thì luôn suy ra được x=y</div>
+                <div class="answer">
+                <input type="radio" name="q19_1" value="true"> Đúng
+                <input type="radio" name="q19_1" value="false"> Sai
+                </div>
+                
+                <div class="answer">Nếu a^x>a^y thì luôn suy ra được x>y</div>
+                <div class="answer">
+                <input type="radio" name="q19_2" value="true"> Đúng
+                <input type="radio" name="q19_2" value="false"> Sai
+                </div>
+                
+                <div class="answer">$Đơn giản biểu thức P=a^{\sqrt{2$</div>
+                <div class="answer">
+                <input type="radio" name="q19_3" value="true"> Đúng
+                <input type="radio" name="q19_3" value="false"> Sai
+                </div>
+                
+                <div class="answer">$(\dfrac{1$</div>
+                <div class="answer">
+                <input type="radio" name="q19_4" value="true"> Đúng
+                <input type="radio" name="q19_4" value="false"> Sai
+                </div>
+                
+                <div class="answer">a</div>
+                <div class="answer">
+                <input type="radio" name="q19_5" value="true"> Đúng
+                <input type="radio" name="q19_5" value="false"> Sai
+                </div>
+                
+                <div class="answer">$\sqrt{2$</div>
+                <div class="answer">
+                <input type="radio" name="q19_6" value="true"> Đúng
+                <input type="radio" name="q19_6" value="false"> Sai
+                </div>
+                
+                <div class="answer">$\sqrt{2$</div>
+                <div class="answer">
+                <input type="radio" name="q19_7" value="true"> Đúng
+                <input type="radio" name="q19_7" value="false"> Sai
+                </div>
+                
+<br><br>
+<button type="button" onclick="chamDiem()">Nộp bài</button>
+
+<h3 id="ketqua"></h3>
+
+</div>
+</body>
+</html>
